@@ -7,9 +7,15 @@ Dr. Stefanos Georgiou
 
 >  **Keywords**:  Back-End, DevOps, Automations, Integrations, and Energy & Run-Time Performance Researcher
 
->  **Get in touch**: firstname at simpletechs dot com, stefanos at simpletechs dot net, Tel: +36 70 624 1550
+>  **Get in touch**: firstname 1316 at gmail dot com, stefanos at simpletechs dot net, Tel: +36 70 624 1550
 
->  **About me**: I am passionate about research, [coding](https://stefanos1316.github.io/programmers_blog/), exploring emerging technologies, and automating repetitive and time-consuming tasks. My research interests include Green and Energy-Efficient Computing, Mining Software Repositories, and Machine Learning. I enjoy working at the command line, particularly in Linux environments, and developing small, independent components and tools that simplify everyday tasks and improve productivity. I am always eager to learn, experiment with new technologies, and build practical solutions to real-world problems. In my free time, I enjoy sports, reading books, and [travelling](https://stefanos1316.github.io/my_blog/index.html).
+>  **About me**: I am passionate about research, [coding](https://stefanos1316.github.io/programmers_blog/),
+exploring emerging technologies, and automating repetitive and time-consuming tasks.
+My research interests include Green and Energy-Efficient Computing, Mining Software Repositories, and Machine Learning.
+I enjoy working at the command line, particularly in Linux environments, and developing small, independent components and
+tools that simplify everyday tasks and improve productivity.
+I am always eager to learn, experiment with new technologies, and build practical solutions to real-world problems.
+In my free time, I enjoy sports, reading books, and [travelling](https://stefanos1316.github.io/my_blog/index.html).
 
 >  **NOTE**:Please consider wathcing the online CV that has diagrams and
 links https://stefanos1316.github.io/my_curriculum_vitae/index.html
@@ -22,8 +28,6 @@ Education
 ---------
 2022-2024
 :   **MSc, Palinka Maaster Consulting**; Hungarian University of Agriculture and Life Science
-
-    *Still in progress
 
 2021-2022
 :   **PostDoctoral, Electrical and Computer Engineering**; Queen's University
@@ -70,7 +74,8 @@ Research Publications
 
 * Journal Articles
      * Tushar Sharma, Maria Kechagia, __Stefanos Georgiou__, Rohit Tiwari, Indira Vats, Hadi Moazen, Federica Sarro. A survey on machine learning techniques for source code analysis. Accpeted for publication in Elsevier Journal of Systems and Software 2024. <br />
-     * Shayan Noei, Heng Li, __Stefanos Georgiou__, Ying Zou. An empirical study of refactoring rhythms and tactics in the software development process. Accepted for publication in Transactions on Software Engineering.
+     [[Link](https://www.sciencedirect.com/science/article/pii/S0164121223003291)]
+     * Shayan Noei, Heng Li, __Stefanos Georgiou__, Ying Zou. An empirical study of refactoring rhythms and tactics in the software development process. Accepted for publication in Transactions on Software Engineering. <br />
      [[Link](https://dl.acm.org/doi/10.1109/TSE.2023.3326775)]
      * Maram Assi, Safwat Hassan, __Stefanos Georgiou__, Ying Zou. Predicting the change impact of resolving defects by leveraging the topics of issue reports in open source software systems. Accepted for publication in Transactions on Software Engineering and Methodology 2023. <br />
      [[Link](https://dl.acm.org/doi/full/10.1145/3593802)]
@@ -121,14 +126,16 @@ Gave Java lectures and tutorials for the 1st and 2nd Coding Boot Camp in Athens,
 [[Repository](https://github.com/codeandwork/courses)] [[Proof](boot_camp_athens_2016_2017.pdf)]
 
 
-Developer Working Experience
-----------------------------
+Programming Experience
+----------------------
 Jul 2022 -- currently
-:  **Back-end developer** @ [SimpleTechs](https://www.simpletechs.net/) (Remote position)
+:  **Back-end developer:** @ [SimpleTechs](https://www.simpletechs.net/) (Remote position)
     
-    * Developing applications with TypeScript and via [NestJS](https://nestjs.com/) frameworks.
+    * Developing TypeScript applicatios using [NestJS](https://nestjs.com/) framework.
 
-    * Using Postgres as database, GQL, and [Prisma client](https://www.prisma.io/client) to manage database access.
+    * Using Postgres, GraphQL, PrismaClient, Dockers, Jest and Bash scripting to automate repeated and cumbersome tasks.
+
+    * Setting code quality triggers and hooks to ensure consistency.
 
     * Developed core services for [flexgold app](https://flexgold.com/en/)
 
@@ -153,7 +160,7 @@ Feb 2021 -- Jul 2022
     * Creating [pre-commit hooks](https://pre-commit.com/hooks) to maintaine source code quality.
 
 Feb 2021 -- Feb 2022
-:   **PostDoctoral, Electrical and Computer Engineering**
+:   **PostDoctoral, Electrical and Computer Engineering:** @ [Queen's University](https://www.queensu.ca/)
 
     Working as a **full time** researcher for the Software Analytics and Evolution Lab at Queen's University, Canada
 
@@ -162,7 +169,7 @@ Feb 2021 -- Feb 2022
     * Assisting PhD and Master students in their research projects.
 
 Dec 2020 -- Feb 2021
-:   **Software Developer** @ [Greek Free, Open Source Software](https://gfoss.eu/)
+:   **Software Developer:** @ [Greek Free, Open Source Software](https://gfoss.eu/)
 
     Developing a privacy-preserving epidemic dosimeter based on contact tracing (**full time**). [Proof](gfoss_2020.pdf) [Repository](https://github.com/eellak/epidose.git)
     
@@ -190,43 +197,25 @@ Jan 2016 -- Jan 2019
 TECH SKILLSET
 -------------
 *Back-End*
-:   BASH and SHELL: often automating cumbersome and time consuming tasks
-:   NodeJS: mainly using Express and prefer Mocha-Chai for testing
-:   Java: was teaching it during my PhD
-:   Python: No need to read tutorials, feeling confy to code anytime
-:   C and C++: First languages to learn and impressed by their performance
-:   MongoDB: Can use native but prefer Mongoose
-:   Code Quality: Coveralls, NYC, ESLint, Prettier, and so on
-:   Pre-commit hooks: Creating my own pre-commit hooks to ease boring tasks
+:   BASH and SHELL: often automating cumbersome and time consuming tasks.
+:   NodeJS: mainly using Express and prefer Mocha-Chai for testing.
+:   Java: was teaching it during my PhD and bootcamps,
+:   Python: No need to read tutorials, feeling confy to code anytime.
+:   C and C++: First languages to learn and impressed by their performance.
+:   MongoDB: Can use native but prefer Mongoose.
+:   Code Quality: Coveralls, NYC, ESLint, Prettier, and so on.
+:   Pre-commit hooks: Creating my own pre-commit hooks to ease boring tasks.
 
 *DevOps*
-:   Ci/CD: Fan of Travis, GitLab, and GitHub Actions
-:   Containers and Compose: to facilitate app deployment and execution 
-:   Hosting: used Firebase, AWS, and Google App Engine
-:   Mobile CI/CD: Bitrise with Cordova wrapper for mobile apps
-:   Configuration Management: knows Ansible because he enjoys YAML
+:   CI/CD with Travis, GitLab, GitHub Actions, and BitBucket.
+:   Containers and Compose to facilitate app deployment and execution.
+:   Hosting using Firebase, AWS services, and Google App Engine.
+:   Mobile CI/CD: Bitrise with Cordova wrapper for mobile apps.
+:   Configuration Management with Ansible.
 
 *Certificates*
 :  Unix Tools: [Data, Software, and Production Engineering](unix_tools_edx.pdf)               
 :  MongoDB: [Basics](mongodb_m001.pdf), [Aggregation](mongodb_m121.pdf), [JavaScript](mongodb_m220.pdf), and [Performance](mongodb_m201.pdf)
-                   
-<script
-  src="https://unpkg.com/github-calendar@latest/dist/github-calendar.min.js"
-></script>
-
-<link
-   rel="stylesheet"
-   href="https://unpkg.com/github-calendar@latest/dist/github-calendar-responsive.css"
-/>
-
-<div class="calendar">
-    Loading the data just for you.
-</div>
-
-<script>
-    GitHubCalendar(".calendar", "stefanos1316", { responsive: true });
-</script>
-
 
 Recognitions and Language
 --------------------------
@@ -251,7 +240,6 @@ Recognitions and Language
     * Teaching in Athens and visiting islands in Greece (Fall Semester of 2016 till now) 
     * Biked in Delft, the Netherlands for my PhD secondment (Half month of Sept. 2017) 
 
-
 My Academic Genealogy Tree
 --------------------------
 <p align="center">
@@ -260,5 +248,4 @@ My Academic Genealogy Tree
 <tr><td class="caption" align="center">Zoom-in for more details</td></tr>
 </table>
 </p>
-
 ------------------------------------------
