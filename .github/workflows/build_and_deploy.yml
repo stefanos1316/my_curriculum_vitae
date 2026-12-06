@@ -6,9 +6,6 @@ on:
   pull_request:
     branches: [ master ]
 
-permissions:
-  contents: read
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -25,27 +22,6 @@ jobs:
     - name: Build new content 🛎️
       run: |
         make
-    - name: Prepare site assets
-      run: |
-        cp certificates/* degrees/* proofs/* publications/*/* achievements/* img/* web/
-    - name: Upload Pages artifact
-      uses: actions/upload-pages-artifact@v3
-      with:
-        path: web
-
-  deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-    - name: Configure Pages
-      uses: actions/configure-pages@v5
       with:
         enablement: true
         token: ${{ secrets.TOKEN }}
